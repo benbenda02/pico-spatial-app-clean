@@ -33,3 +33,9 @@
 
 ## 隐私与说明
 - 示例数据均为演示内容；AI 为可选增强，不配置 Key 不影响核心闭环。
+
+
+## 图标一致性修复（2026-12-18 驳回后）
+- 驳回原因：后台图标与实际呈现不一致。
+- 修复：应用启动图标（adaptive foreground/background 与各密度 mipmap ic_launcher/ic_launcher_round）统一换成后台深蓝底黄闪电图标，docs/assets/icon.png 同图，VibeLab 重交上传同一图标。
+- 版本：V1.0.2，versionCode 6。
