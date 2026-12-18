@@ -30,7 +30,7 @@ To build and run this project, configure your development environment by followi
 
 ```bash
 git clone <repository-url>
-cd Physics
+cd pico-spatial-app-clean
 ```
 
 ### 2. Open in Android Studio
@@ -57,7 +57,7 @@ Launch Android Studio, select **Open an Existing Project**, and choose the `Phys
 This project follows a modular architecture to separate application logic from 3D resources:
 
 ```txt
-Physics/
+pico-spatial-app-clean/
 ├── app/                                  # Main application module
 │   └── src/main/
 │       ├── java/com/pico/spatial/sample/physics/ # Kotlin source files
@@ -82,16 +82,9 @@ Physics/
 └── settings.gradle.kts                   # Project settings and SDK configuration
 ```
 
-## Editing 3D Assets
+## Prebuilt Spatial Bundle
 
-To modify or extend the 3D assets in this project:
-
-1. In Android Studio, expand the **editor-asset** module
-2. Navigate to **res3d/Sample_physics/ModelView**
-3. Click **Open in Editor** in the top-right corner to launch the PICO Spatial Editor
-4. Use the editor to adjust the distribution room scene layout or add new equipment models
-
-![Spatial Editor](.github/editor.png)
+The spatial scene ships prebuilt as `app/src/main/assets/editor-asset.bundle`. No Spatial Editor and no editor-asset module are required: clone, open in Android Studio (or run the Gradle wrapper / GitHub Actions), and build the `app` module directly.
 
 ## Learning Resources
 
@@ -111,3 +104,12 @@ For questions, issues, or feature requests, please contact us through the [PICO 
 ---
 
 Developed for the PICO Space Program 2026 competition
+
+
+## 最终完美版（V1.0.1 备用分支 perfect/final-v1）
+
+![Poster](docs/assets/poster.jpg)
+
+- 完成进度条与百分比、2560x1440 海报/截图、1024x1024 图标（docs/assets/）。
+- 预打包 bundle（约 11 MB），无编辑器依赖，克隆即可构建；CI 构建前校验 bundle 且确认无 editor-asset。
+- 方案与重交记录见 [docs/PERFECT_PLAN.md](docs/PERFECT_PLAN.md)。

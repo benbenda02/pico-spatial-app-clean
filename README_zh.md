@@ -30,7 +30,7 @@
 
 ```bash
 git clone <repository-url>
-cd Physics
+cd pico-spatial-app-clean
 ```
 
 ### 2. 在 Android Studio 中打开项目
@@ -57,7 +57,7 @@ cd Physics
 本项目采用模块化架构，将应用逻辑与 3D 资源分离：
 
 ```txt
-Physics/
+pico-spatial-app-clean/
 ├── app/                                  # 主应用模块
 │   └── src/main/
 │       ├── java/com/pico/spatial/sample/physics/ # Kotlin 源代码
@@ -111,3 +111,12 @@ Physics/
 ---
 
 为 PICO Space Program 2026 比赛开发
+
+
+## 最终完美版（V1.0.1 备用分支 perfect/final-v1）
+
+![Poster](docs/assets/poster.jpg)
+
+- 完成进度条与百分比、2560x1440 海报/截图、1024x1024 图标（docs/assets/）。
+- 预打包 bundle（约 11 MB），无编辑器依赖，克隆即可构建；CI 构建前校验 bundle 且确认无 editor-asset。
+- 方案与重交记录见 [docs/PERFECT_PLAN.md](docs/PERFECT_PLAN.md)。

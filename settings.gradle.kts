@@ -27,5 +27,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Physics"
+rootProject.name = "DistributionRoomInspection"
 include(":app")
